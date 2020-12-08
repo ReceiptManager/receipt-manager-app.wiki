@@ -1,3 +1,5 @@
-[<img src="https://i.imgur.com/DTbi7LK.png" width="150">](https://apt.izzysoft.de/fdroid/index/apk/org.receipt_manager)
+All github releases are automatically cloned to izzydroid (a fdroid repository). You can install `FDROID` and add the lizzydroid
+source. After you can search for `ReceiptManager` and install it like on google play.
 
-You can find precompiled applications on the github release page.
+### Github released
+There are also precompiled apks available at the Github release page.
