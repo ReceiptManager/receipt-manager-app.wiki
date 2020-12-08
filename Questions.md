@@ -1,0 +1,2 @@
+If there any questions, bug or enhancements, please raise an issue or read my medium article about this. You can
+find the article [here](https://medium.com/swlh/fuzzy-receipt-parser-and-manager-cb614e4eaa6a)
