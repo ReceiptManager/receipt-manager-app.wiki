@@ -7,3 +7,4 @@ Thank you for providing these free logos.
 | Health icon |  Eucalypt | https://www.flaticon.com/free-icon/health-check_2463800?term=health&page=1&position=6 |
 | Entertainment icon | Photo3_Idea_studio | https://www.flaticon.com/free-icon/popcorn_3163478?term=entertainment&page=1&position=9 |
 
+Thank you for providing the illustrations. You can find them at: https://www.undraw.co
